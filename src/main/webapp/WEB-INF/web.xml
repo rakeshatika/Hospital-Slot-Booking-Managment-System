@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd" id="WebApp_ID" version="5.0">
+  <display-name>Hospital</display-name>
+  <welcome-file-list>
+  <welcome-file>Login.jsp</welcome-file>
+    <welcome-file>Register.jsp</welcome-file>
+    <welcome-file>admin-dashboard.jsp</welcome-file>
+    <welcome-file>doctor-dashboard.jsp</welcome-file>
+    <welcome-file>patient-dashboard.jsp</welcome-file>
+    <welcome-file>adminhome.jsp</welcome-file>
+      <welcome-file>viewDoctors.jsp</welcome-file>
+      <welcome-file>AddDoctor.jsp</welcome-file>
+      <welcome-file>AddDoctor1.jsp</welcome-file>
+      <welcome-file>appointmentsuccess.jsp</welcome-file>
+      <welcome-file>bookAppointment.jsp</welcome-file>
+      <welcome-file>Updateappointment.jsp</welcome-file>
+      <welcome-file>Viewappointmentpatient.jsp</welcome-file>
+      <welcome-file>Viewappointments.jsp</welcome-file>
+    
+    
+  </welcome-file-list>
+</web-app>
